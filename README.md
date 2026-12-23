@@ -35,3 +35,14 @@ Script em Python para consulta automatizada a **fontes públicas e abertas** vol
    ```bash
    git clone [https://github.com/SEU_USUARIO/osint-desaparecidos.git](https://github.com/SEU_USUARIO/osint-desaparecidos.git)
    cd osint-desaparecidos
+## Licença
+
+Este projeto está licenciado sob a **Licença MIT** — veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+Em resumo, você pode:
+* **Usar, copiar, modificar e distribuir** o código, inclusive para fins comerciais.
+* **Adaptar e publicar** versões derivadas.
+
+**Condições:**
+* Manter o aviso de copyright e o texto da licença nas cópias ou partes substanciais do software.
+* O software é fornecido **"como está"**, sem garantias de qualquer tipo, e os autores não se responsabilizam por eventuais danos decorrentes do uso.
